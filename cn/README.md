@@ -42,7 +42,7 @@ The aim of this tutorial is to explain:
 
 1. If you are using docker engine version > 21 then `compose` command is included in `docker`. If you do not have docker installed [follow the training material](../README.md).
 2. We are using `docker compose` without `-` in this tutorial, so if you installed `docker-compose` please adjust the commands accordingly.
-3. It is recommended to use a docker account when you are pulling images. On dockerhub there is a limit for `anonymous` pull request. Probably at the day of the workshop not everyone will be able to pull the images. So it is good if you pull images in advance.
+3. It is recommended to use a docker account when you are pulling images.
 
 **Reading time**: ~ 20mins
 
